@@ -4,7 +4,7 @@
   "private": true,
   "description": "The deterministic context and AI reasoning layer for Italian residential buildings.",
   "license": "Apache-2.0",
-  "author": "amerigodot",
+  "author": "Amerigo Di Maria",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
